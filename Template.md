@@ -37,6 +37,20 @@ page:
   inside: 30mm
 ```
 
+The `size` property supports the following values:
+
+* `A3`
+* `A4`
+* `A5`
+* `Executive`
+* `JIS B5`
+* `Tabloid`
+* `Legal`
+* `Letter`
+* `PA4`
+
+If a required page size is not supported, properties `height` and `width` can be used to define the page size.
+
 ## Header and footer
 
 The `content` property in `header` or `footer` can be fixed text or can reference fields using curly braces. Supported fields are:
@@ -49,6 +63,20 @@ The `content` property in `header` or `footer` can be fixed text or can referenc
 ```yaml
 header:
   content: "{title} — {chapter}"
+  border-after: solid 1pt black
+```
+
+For separate header or footer definition for recto and verso pages, `odd` and `even` properties can be used.
+
+```yaml
+header:
+  border-after: solid 1pt black
+  odd:
+    content: "{title}"
+    text-align: end
+  even:
+    content: "{chapter}"
+    text-align: start
 ```
 
 ## Variables
@@ -81,7 +109,7 @@ page:
 ```yaml
 extends: base.yaml
 page:
-  size: letter
+  size: Letter
 style:
   topic:
     color: $brand-primary-color
