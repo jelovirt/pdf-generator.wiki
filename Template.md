@@ -79,6 +79,54 @@ header:
     text-align: start
 ```
 
+## Styles
+
+Properties under `style` fall into block and in-line categories. Each category takes XSL-FO property definitions and properties specific to that style.
+
+Block properties:
+
+* `body`
+* `topic`
+* `topic_topic`
+* `topic_topic_topic`
+* `topic_topic_topic_topic`
+* `section`
+* `dl`
+* `example`
+* `example_title`
+* `fig`
+* `note`
+* `ol`
+* `ul`
+* `pre`
+* `codeblock`
+* `table`
+* `toc_1`
+* `toc_2`
+* `toc_3`
+* `toc_4`
+
+Inline properties:
+
+* `link`
+* `tm`
+
+```yaml
+style:
+  body:
+    font-family: serif
+    font-size: 12pt
+    space-after: 6pt
+    space-before: 6pt
+    start-indent:
+  topic:
+    font-family: sans-serif
+    font-size: 26pt
+  link:
+    color: blue
+    text-decoration: underline
+```
+
 ## Variables
 
 Template properties can use variable in property values. Variable references are text values that start with a dollar sign. Variable declarations are normal properties where the name of the property is concatenated value of flattened property names separated with a hyphen.
