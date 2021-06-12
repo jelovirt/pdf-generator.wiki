@@ -53,7 +53,7 @@ header:
 
 ## Variables
 
-Template properties can use variable in property values. Variable references are text values that start with a dollar sign. Variable declarations are normal properties where the name of the property is concatenated value of flattened property names separated with a hyphen.
+Template properties can use variable in property values. Variable references are text values that start with a dollar sign. Variable declarations are normal properties where the name of the property is concatenated value of flattened property names separated with a hyphen. By convention value declarations are under `brand` and `brand-` prefix can be omitted from the variable reference.
 
 ```yaml
 brand:
@@ -63,7 +63,7 @@ brand:
 style:
  topic:
    color: $brand-primary-color
-   font-family: $brand-font-header
+   font-family: $font-header
 ```
 
 ## Extending templates
