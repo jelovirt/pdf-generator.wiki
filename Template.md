@@ -1,0 +1,52 @@
+DITA-OT plug-in `com.elovirta.pdf` extends the built-in PDF2 plug-in by adding support for `template` property. The `template` property takes a path to a template file and changes the styling of the PDF2 output without needing to extend the transtype with XSLT.
+
+## Template
+
+The template is either JSON or YAML file.
+
+```yaml
+page:
+  size: A4
+header:
+  content: "{title}"
+  border-after: solid 1pt black
+footer:
+  content: "{folio}"
+  text-align: center
+style:
+  body:
+    font-family: Times New Roman
+  topic:
+    font-family: Arial
+    font-size: 26pt
+    font-weight: bold
+    color: gray
+```
+
+### Page
+
+Page size and orientation can be set with `size` and `orientation` properties. Page margins are set with `top`, `outside`, `bottom`, and `inside` properties.
+
+```yaml
+page:
+  size: A4
+  orientation: portrait
+  top: 20mm
+  outside: 20mm
+  bottom: 20mm
+  inside: 30mm
+```
+
+### Header and footer
+
+The `content` property in `header` or `footer` can be fixed text or can reference fields using curly braces. Supported fields are:
+
+*   `title`: Map title
+*   `chapter`: Map chapter title
+*   `folio`: current page number
+*   `folio-with-total`: current page number with total number of pages
+
+```yaml
+header:
+  content: "{title} — {chapter}"
+```
