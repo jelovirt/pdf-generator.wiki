@@ -1,6 +1,6 @@
 DITA-OT plug-in `com.elovirta.pdf` extends the built-in PDF2 plug-in by adding support for `template` property. The `template` property takes a path to a template file and changes the styling of the PDF2 output without needing to extend the transtype with XSLT.
 
-## Template
+## Template file
 
 The template is either JSON or YAML file.
 
@@ -23,7 +23,7 @@ style:
     color: gray
 ```
 
-### Page
+## Page
 
 Page size and orientation can be set with `size` and `orientation` properties. Page margins are set with `top`, `outside`, `bottom`, and `inside` properties.
 
@@ -37,7 +37,7 @@ page:
   inside: 30mm
 ```
 
-### Header and footer
+## Header and footer
 
 The `content` property in `header` or `footer` can be fixed text or can reference fields using curly braces. Supported fields are:
 
@@ -51,7 +51,7 @@ header:
   content: "{title} — {chapter}"
 ```
 
-### Variables
+## Variables
 
 Template properties can use variable in property values. Variable references are text values that start with a dollar sign. Variable declarations are normal properties where the name of the property is concatenated value of flattened property names separated with a hyphen.
 
@@ -64,4 +64,25 @@ style:
  topic:
    color: $brand-primary-color
    font-family: $brand-font-header
+```
+
+## Extending templates
+
+A template can extend another template using `extends` property. The value of `extends` is a URL to template being extended.
+
+`base.yaml`
+```yaml
+brand:
+  primary-color: orange
+page:
+  size: A4
+```
+`theme.yaml`
+```yaml
+extends: base.yaml
+page:
+  size: letter
+style:
+  topic:
+    color: $brand-primary-color
 ```
