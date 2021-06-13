@@ -1,0 +1,173 @@
+DITA-OT plug-in `com.elovirta.pdf` extends the built-in PDF2 plug-in by adding support for `theme` property. The `theme` property takes a path to a theme file and changes the styling of the PDF2 output without needing to extend the transtype with XSLT.
+
+## Theme file
+
+The theme is either JSON or YAML file.
+
+```yaml
+page:
+  size: A4
+header:
+  content: "{title}"
+  border-after: solid 1pt black
+footer:
+  content: "{folio}"
+  text-align: center
+style:
+  body:
+    font-family: Times New Roman
+  topic:
+    font-family: Arial
+    font-size: 26pt
+    font-weight: bold
+    color: gray
+```
+
+## Page
+
+Page size and orientation can be set with `size` and `orientation` keys. Page margins are set with `top`, `outside`, `bottom`, and `inside` keys.
+
+```yaml
+page:
+  size: A4
+  orientation: portrait
+  top: 20mm
+  outside: 20mm
+  bottom: 20mm
+  inside: 30mm
+```
+
+The `size` key supports the following values:
+
+* `A3`
+* `A4`
+* `A5`
+* `Executive`
+* `JIS B5`
+* `Tabloid`
+* `Legal`
+* `Letter`
+* `PA4`
+
+If a required page size is not supported, keys `height` and `width` can be used to define the page size.
+
+## Header and footer
+
+The `content` key in `header` or `footer` can be fixed text or can reference fields using curly braces. Supported fields are:
+
+*   `title`: Map title
+*   `chapter`: Map chapter title
+*   `folio`: current page number
+*   `folio-with-total`: current page number with total number of pages
+
+```yaml
+header:
+  content: "{title} — {chapter}"
+  border-after: solid 1pt black
+```
+
+For separate header or footer definition for recto and verso pages, `odd` and `even` keys can be used.
+
+```yaml
+header:
+  border-after: solid 1pt black
+  odd:
+    content: "{title}"
+    text-align: end
+  even:
+    content: "{chapter}"
+    text-align: start
+```
+
+## Styles
+
+Keys under `style` fall into block and in-line categories. Each category takes XSL-FO key definitions and keys specific to that style.
+
+While the style keys may look like CSS, the keys are XSL-FO properties and the underlying PDF2 plug-in does not use CSS compatibility properties.
+
+* Instead of `padding-top`, use `padding-before`.
+* Instead of `margin-left`, use `start-indent`. Note that these two keys do not have matching semantics, see [XSL 1.1][refine-margin-space-indent].
+
+[refine-margin-space-indent]: https://www.w3.org/TR/xsl11/#refine-margin-space-indent
+
+There is no default theme that defines base key values. Instead a theme extends the PDF2 default styling. If you want to set sane defaults, use [`extends` key](#extending-themes) to set defaults.
+
+Block keys:
+
+* `body`
+* `topic`
+* `topic_topic`
+* `topic_topic_topic`
+* `topic_topic_topic_topic`
+* `section`
+* `dl`
+* `example`
+* `example_title`
+* `fig`
+* `note`
+* `ol`
+* `ul`
+* `pre`
+* `codeblock`
+* `table`
+* `toc_1`
+* `toc_2`
+* `toc_3`
+* `toc_4`
+
+Inline keys:
+
+* `link`
+* `tm`
+
+```yaml
+style:
+  body:
+    font-family: serif
+    font-size: 12pt
+    space-after: 6pt
+    space-before: 6pt
+    start-indent:
+  topic:
+    font-family: sans-serif
+    font-size: 26pt
+  link:
+    color: blue
+    text-decoration: underline
+```
+
+## Variables
+
+Theme keys can use variables in key values. Variable references are text values that start with a dollar sign. Variable declarations are normal keys where the name of the key is concatenated value of flattened key names separated with a hyphen.
+
+```yaml
+brand:
+  primary-color: orange
+  font:
+    header: Helvetica
+style:
+ topic:
+   color: $brand-primary-color
+   font-family: $brand-font-header
+```
+
+## Extending themes
+
+A theme can extend another theme using `extends` key. The value of `extends` is a URL to theme being extended.
+
+`base.yaml`
+```yaml
+brand:
+  primary-color: orange
+page:
+  size: A4
+```
+`theme.yaml`
+```yaml
+extends: base.yaml
+page:
+  size: Letter
+style:
+  topic:
+    color: $brand-primary-color
+```
