@@ -2,7 +2,7 @@ DITA-OT plug-in `com.elovirta.pdf` extends the built-in PDF2 plug-in by adding s
 
 ## Theme file
 
-The theme is either JSON or YAML file.
+A theme is either JSON or YAML file.
 
 ```yaml
 page:
@@ -49,7 +49,7 @@ The `size` key supports the following values:
 * `Letter`
 * `PA4`
 
-If a required page size is not supported, keys `height` and `width` can be used to define the page size.
+If a required page size is not supported, `height` and `width` keys can be used to define the page size.
 
 ## Header and footer
 
@@ -66,7 +66,7 @@ header:
   border-after: solid 1pt black
 ```
 
-For separate header or footer definition for recto and verso pages, `odd` and `even` keys can be used.
+For separate header or footer definition for recto and verso pages, use `odd` and `even` keys.
 
 ```yaml
 header:
@@ -90,7 +90,7 @@ While the style keys may look like CSS, the keys are XSL-FO properties and the u
 
 [refine-margin-space-indent]: https://www.w3.org/TR/xsl11/#refine-margin-space-indent
 
-There is no default theme that defines base key values. Instead a theme extends the PDF2 default styling. If you want to set sane defaults, use [`extends` key](#extending-themes) to set defaults.
+There is no default theme that defines base key values. Instead, a theme extends the PDF2 default styling. If you want to set sane defaults, use [`extends` key](#extending-themes) to set defaults.
 
 Block keys:
 
@@ -153,7 +153,7 @@ style:
 
 ## Extending themes
 
-A theme can extend another theme using `extends` key. The value of `extends` is a URL to theme being extended.
+A theme can extend another theme using `extends` key. The value of `extends` is a URL to the theme being extended.
 
 `base.yaml`
 ```yaml
@@ -162,9 +162,9 @@ brand:
 page:
   size: A4
 ```
-`theme.yaml`
+`product/theme.yaml`
 ```yaml
-extends: base.yaml
+extends: ../base.yaml
 page:
   size: Letter
 style:
