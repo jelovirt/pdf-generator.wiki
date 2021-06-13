@@ -83,6 +83,15 @@ header:
 
 Properties under `style` fall into block and in-line categories. Each category takes XSL-FO property definitions and properties specific to that style.
 
+While the style properties may look like CSS, the properties are XSL-FO and the underlying PDF2 plug-in does not use CSS compatibility properties.
+
+* Instead of `padding-top`, use `padding-before`.
+* Instead of `margin-left`, use `start-indent`. Note that these two properties do not have matching semantics, see [XSL 1.1][refine-margin-space-indent].
+
+[refine-margin-space-indent]: https://www.w3.org/TR/xsl11/#refine-margin-space-indent
+
+There is no default theme that defines base property values. Instead a template extends the PDF2 default styling. If you want to set sane defaults, use [`extends` property](#extending-templates) to set defaults.
+
 Block properties:
 
 * `body`
