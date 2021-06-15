@@ -115,10 +115,14 @@ Block keys:
 * `toc_3`
 * `toc_4`
 
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
 Inline keys:
 
 * `link`
 * `tm`
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
 ```yaml
 style:
