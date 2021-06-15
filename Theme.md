@@ -94,33 +94,33 @@ There is no default theme that defines base key values. Instead, a theme extends
 
 Block keys:
 
-* `body`
-* `topic`
-* `topic_topic`
-* `topic_topic_topic`
-* `topic_topic_topic_topic`
-* `section`
-* `dl`
-* `example`
-* `example_title`
-* `fig`
-* `note`
-* `ol`
-* `ul`
-* `pre`
-* `codeblock`
-* `table`
-* `toc_1`
-* `toc_2`
-* `toc_3`
-* `toc_4`
+* [`body`](#body)
+* [`topic`](#topic)
+* [`topic_topic`](#topic_topic)
+* [`topic_topic_topic`](#topic_topic_topic)
+* [`topic_topic_topic_topic`](#topic_topic_topic_topic)
+* [`section`](#section)
+* [`dl`](#dl)
+* [`example`](#example)
+* [`example_title`](#example_title)
+* [`fig`](#fig)
+* [`note`](#note)
+* [`ol`](#ol)
+* [`ul`](#ul)
+* [`pre`](#pre)
+* [`codeblock`](#codeblock)
+* [`table`](#table)
+* [`toc_1`](#toc_1)
+* [`toc_2`](#toc_2)
+* [`toc_3`](#toc_3)
+* [`toc_4`](#toc_4)
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 Inline keys:
 
-* `link`
-* `tm`
+* [`link`](#link)
+* [`tm`](#tm)
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
