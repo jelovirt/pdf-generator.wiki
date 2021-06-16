@@ -2,6 +2,8 @@ Examples of theme files.
 
 ## Configure header and footer
 
+### Simplex
+
 ```yaml
 page:
   size: A4
@@ -18,6 +20,8 @@ footer:
   border-before: solid 1pt black
   text-align: center
 ```
+
+### Duplex
 
 ```yaml
 page:
