@@ -14,7 +14,7 @@ page:
 
 ```
 
-## Simplex
+## Simple header and footer
 
 ```yaml
 header:
@@ -35,7 +35,7 @@ footer:
 
 ![](simplex.png)
 
-## Duplex
+## Duplex header and footer
 
 ```yaml
 mirror_page_margins: true
