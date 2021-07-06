@@ -1,8 +1,8 @@
+# Configure header and footer
+
 Examples of theme files.
 
-## Configure header and footer
-
-### Simplex
+## Page size
 
 ```yaml
 page:
@@ -11,38 +11,75 @@ page:
   outside: 20mm
   bottom: 20mm
   inside: 20mm
+
+```
+
+## Simplex
+
+```yaml
 header:
   content: "{title}"
-  border-after: solid 1pt black
+  start-indent: 10mm
+  end-indent: 10mm
+  padding-after: 6pt
+  border-bottom: solid 1pt black
   text-align: center
 footer:
   content: "{folio-with-total}"
-  border-before: solid 1pt black
+  start-indent: 10mm
+  end-indent: 10mm
+  padding-before: 6pt
+  border-top: solid 1pt black
   text-align: center
 ```
 
-### Duplex
+![](simplex.png)
+
+## Duplex
 
 ```yaml
-page:
-  size: A4
-  top: 20mm
-  outside: 20mm
-  bottom: 20mm
-  inside: 30mm
 mirror_page_margins: true
 header:
-  border-after: solid 1pt black
-  text-align: end
+  start-indent: 10mm
+  end-indent: 10mm
+  padding-after: 6pt
+  border-bottom: solid 1pt black
   odd:
     content: "{title}"
+    text-align: end
   even:
     content: "{chapter}"
+    text-align: start
 footer:
-  border-before: solid 1pt black
-  text-align: center
+  start-indent: 10mm
+  end-indent: 10mm
+  padding-after: 6pt
+  border-bottom: solid 1pt black
   odd:
     content: "{folio-with-total}"
+    text-align: end
   even:
     content: "{folio-with-total}"
+    text-align: start
 ```
+
+![](duplex.verso.png) ![](duplex.recto.png)
+
+## Header image
+
+```yaml
+header:
+  content: "DITA-OT"
+  start-indent: 25mm
+  space-before: 10mm
+  line-height: 10mm
+  padding-left: 15mm
+  text-align: start
+  font-family: Helvetica
+  dominant-baseline: middle
+  background-image: dita-ot-logo.svg
+  background-repeat: no-repeat
+```
+
+![](header-image.png)
+
