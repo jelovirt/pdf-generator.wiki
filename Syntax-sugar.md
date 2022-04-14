@@ -1,0 +1,27 @@
+The theme files can contain [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) to make writing files easier. When theme files are read, they are "desugared" before passing the theme files to stylesheet generator.
+
+## Content
+
+The authoring format of `content` key is DSL that support field and variable references mixed with text.
+
+```yaml
+content: "{#copyright} {year} ACME Corporation"
+```
+
+desugars to
+
+```yaml
+content:
+- kind: variable  
+  value: copyright
+- kind: text  
+  value: " "
+- kind: field
+  value: year
+- kind: text  
+  value: " ACME Corporation"
+```
+
+this could result in for example
+
+> © 2022 ACME Corporation
