@@ -29,3 +29,16 @@ this could result in for example
 # Page dimensions
 
 When page dimensions are defined using `size` and `orientation` and keys, they are desugared to `width` and `height` keys using mapping table for known page sizes.
+
+```yaml
+page:
+  size: A4
+```
+
+desugars to
+
+```yaml
+page:
+  width: 210mm
+  height: 297mm
+```
