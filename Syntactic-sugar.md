@@ -25,3 +25,7 @@ content:
 this could result in for example
 
 > © 2022 ACME Corporation
+
+# Page dimensions
+
+When page dimensions are defined using `size` and `orientation` and keys, they are desugared to `width` and `height` keys using mapping table for known page sizes.
