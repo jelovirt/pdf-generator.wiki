@@ -26,7 +26,7 @@ this could result in for example
 
 > © 2022 ACME Corporation
 
-# Page dimensions
+## Page dimensions
 
 When page dimensions are defined using `size` and `orientation` and keys, they are desugared to `width` and `height` keys using mapping table for known page sizes.
 
@@ -41,4 +41,26 @@ desugars to
 page:
   width: 210mm
   height: 297mm
+```
+
+## Header and footer
+
+Style keys for `header` and `footer` are collected under `odd` and `even` keys. 
+
+```yaml
+header:
+  color: silver
+  odd:
+    font-weight: bold
+```
+
+desugars to
+
+```yaml
+header:
+  odd:
+    font-weight: bold
+    color: silver
+  even:
+    color: silver
 ```
