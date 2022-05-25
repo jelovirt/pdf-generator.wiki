@@ -152,11 +152,15 @@ First level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
+* `title-numbering = boolean`
+
 ### `topic_topic`
 
 Second level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+* `title-numbering = boolean`
 
 ### `topic_topic_topic`
 
@@ -164,11 +168,15 @@ Third level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
+* `title-numbering = boolean`
+
 ### `topic_topic_topic_topic`
 
 Fourth level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+* `title-numbering = boolean`
 
 ### `section`
 
