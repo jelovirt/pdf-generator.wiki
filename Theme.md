@@ -35,6 +35,7 @@ page:
   outside: 20mm
   bottom: 20mm
   inside: 30mm
+mirror_page_margins: true
 ```
 
 The `size` key supports the following values:
@@ -50,6 +51,8 @@ The `size` key supports the following values:
 * `PA4`
 
 If a required page size is not supported, `height` and `width` keys can be used to define the page size.
+
+Mirror pages are set with `mirror_page_margins` key; mirror margins defaults to `false`.
 
 ## Header and footer
 
