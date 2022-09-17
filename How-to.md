@@ -38,25 +38,32 @@ footer:
 ```yaml
 page:
   size: A4
+  # The body content starts 30 mm from top of page edge. 
   top: 30mm
   outside: 20mm
+  # The body content ends 30 mm from bottom of page edge. 
   bottom: 30mm
   inside: 20mm
 header:
+  # The header starts directly from top of page edge and is 20 mm high.
   extent: 20mm
   content: "{title}"
+  # The header content is vertically aligned to bottom of header.
   display-align: after
 footer:
+  # The footer starts directly from bottom of page edge and is 20 mm high.
   extent: 20mm
   content: "{folio-with-total}"
+  # The footer content is vertically aligned to top of footer.
   display-align: before
 ```
 
-The body content starts 30mm from top of page edge and ends 30 mm from bottom of page edge. The header starts directly from top of page edge and is 20 mm high; the header content is vertically aligned to bottom of header. The footer starts directly from bottom of page edge and is 20 mm high; the footer content is vertically aligned to top of footer. 
+If `extent` is not set, the value defaults to page `top` for header and page `bottom` for footer.
 
 ## Duplex header and footer
 
 ```yaml
+# Generate duplex header and footer
 mirror_page_margins: true
 header:
   start-indent: 10mm
@@ -65,9 +72,11 @@ header:
   border-bottom: solid 1pt black
   odd:
     content: "{title}"
+    # On odd/right/recto pages horizontally align content to end/right end.
     text-align: end
   even:
     content: "{chapter}"
+    # On even/left/verso pages horizontally align content to start/left end.
     text-align: start
 footer:
   start-indent: 10mm
@@ -88,6 +97,7 @@ footer:
 
 ```yaml
 header:
+  # Content is text "DITA-OT" that starts 25 mm from start/left edge of header.
   content: "DITA-OT"
   start-indent: 25mm
   space-before: 10mm
@@ -96,6 +106,7 @@ header:
   text-align: start
   font-family: Helvetica
   dominant-baseline: middle
+  # Add image to header top left. 
   background-image: dita-ot-logo.svg
   background-repeat: no-repeat
 ```
