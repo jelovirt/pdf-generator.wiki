@@ -297,6 +297,8 @@ Trademark element.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
+* `symbol-scope = 'always' | 'chapter' | 'never'` — output trademark symbol always, once per chapter, or never.
+
 ## Variables
 
 Theme keys can use variables in key values. Variable references are text values that start with a dollar sign. Variable declarations are normal keys where the name of the key is concatenated value of flattened key names separated with a hyphen.
