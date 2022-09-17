@@ -118,5 +118,5 @@ header:
   background-repeat: no-repeat
 ```
 
-![](header-image.png)
+![](header-image.svg)
 
