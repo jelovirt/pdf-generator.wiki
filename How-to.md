@@ -101,19 +101,22 @@ footer:
 
 ```yaml
 header:
-  # Content is text "DITA-OT" that starts 25 mm from start/left edge of header.
   content: "DITA-OT"
+  # Text starts 25 mm from page left edge.
   start-indent: 25mm
+  # Header start 10 mm from top page edge.
   space-before: 10mm
+  # Header height is 10 mm
   line-height: 10mm
+  # Image left edge is 15 mm to left from text left edge, ie. 10 mm from page left edge
   padding-left: 15mm
   text-align: start
   font-family: Helvetica
   dominant-baseline: middle
-  # Add 10 mm x 10 mm image to header top left. 
+  # 10 mm x 10 mm image
   background-image: dita-ot-logo.svg
   background-repeat: no-repeat
 ```
 
-![](header-image.svg)
+![](header-image.png)
 
