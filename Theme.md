@@ -205,20 +205,20 @@ Example element title.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `fig`
 
 Figure element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
+* `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
+* `caption-position = 'before' | 'after'` — place figure caption before or after figure.
 
 ### `note`
 
 Note element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
 
 ### `ol`
 
@@ -289,6 +289,7 @@ Link elements.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
+* `link-url = 'true' | 'false'` — output URL for external links after explicitly defined link text.
 
 ### `tm`
 
