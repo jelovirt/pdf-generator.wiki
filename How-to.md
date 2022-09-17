@@ -33,7 +33,7 @@ footer:
 
 ![](simplex.png)
 
-## Header and footer size
+## Header and footer size and alignment
 
 ```yaml
 page:
@@ -46,12 +46,13 @@ header:
   extent: 20mm
   content: "{title}"
   display-align: after
-
 footer:
   extent: 20mm
   content: "{folio-with-total}"
   display-align: before
 ```
+
+The body content starts 30mm from top of page edge and ends 30 mm from bottom of page edge. The header starts directly from top of page edge and is 20 mm high; the header content is vertically aligned to bottom of header. The footer starts directly from bottom of page edge and is 20 mm high; the footer content is vertically aligned to top of footer. 
 
 ## Duplex header and footer
 
