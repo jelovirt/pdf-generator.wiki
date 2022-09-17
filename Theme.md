@@ -134,7 +134,7 @@ style:
     font-size: 12pt
     space-after: 6pt
     space-before: 6pt
-    start-indent:
+    start-indent: 25py
   topic:
     font-family: sans-serif
     font-size: 26pt
