@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1"
+     viewBox="0 0 595 195"
+     height="195px" width="595px">
+  <defs>
+  <marker
+      id="arrow"
+      viewBox="0 0 10 10"
+      refX="5"
+      refY="5"
+      fill="red"
+      markerWidth="3"
+      markerHeight="3"
+      orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" />
+  </marker>
+  </defs>
+  <image href="header-image.png" x="0" y="0" width="595" height="195"/>
+  <line
+      x1="0" y1="59"
+      x2="70" y2="59"
+      fill="red"
+      stroke="red"
+      stroke-width="2"
+      marker-end="url(#arrow)" />
+  <text
+      x="1" y="72" font-size="12"
+      fill="red">start-indent: 25mm</text>
+  <line
+      x1="70" y1="20"
+      x2="30" y2="20"
+      fill="red"
+      stroke="red"
+      stroke-width="2"
+      marker-end="url(#arrow)" />
+  <text
+      x="10" y="15" font-size="12"
+      fill="red">padding-left: 15mm</text>
+
+  <line
+      x1="110" y1="0"
+      x2="110" y2="25"
+      fill="red"
+      stroke="red"
+      stroke-width="2"
+      marker-end="url(#arrow)" />
+  <text
+      x="120" y="15" font-size="12"
+      fill="red">space-before: 10mm</text>
+
+  <line
+      x1="120" y1="25"
+      x2="120" y2="50"
+      fill="red"
+      stroke="red"
+      stroke-width="2"
+      marker-end="url(#arrow)" />
+  <text
+      x="130" y="40" font-size="12"
+      fill="red">line-height: 10mm</text>
+</svg>
