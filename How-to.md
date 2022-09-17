@@ -21,19 +21,37 @@ header:
   content: "{title}"
   start-indent: 10mm
   end-indent: 10mm
-  padding-after: 6pt
   border-bottom: solid 1pt black
   text-align: center
 footer:
   content: "{folio-with-total}"
   start-indent: 10mm
   end-indent: 10mm
-  padding-before: 6pt
   border-top: solid 1pt black
   text-align: center
 ```
 
 ![](simplex.png)
+
+## Header and footer size
+
+```yaml
+page:
+  size: A4
+  top: 30mm
+  outside: 20mm
+  bottom: 30mm
+  inside: 20mm
+header:
+  extent: 20mm
+  content: "{title}"
+  display-align: after
+
+footer:
+  extent: 20mm
+  content: "{folio-with-total}"
+  display-align: before
+```
 
 ## Duplex header and footer
 
