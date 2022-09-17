@@ -45,15 +45,19 @@ page:
   bottom: 30mm
   inside: 20mm
 header:
+  content: "{title}"
   # The header starts directly from top of page edge and is 20 mm high.
   extent: 20mm
-  content: "{title}"
+  # The header starts 20 mm from start/left of page edge
+  start-indent: 20mm
   # The header content is vertically aligned to bottom of header.
   display-align: after
 footer:
+  content: "{folio-with-total}"
   # The footer starts directly from bottom of page edge and is 20 mm high.
   extent: 20mm
-  content: "{folio-with-total}"
+  # The footer starts 20 mm from start/left of page edge
+  start-indent: 20mm
   # The footer content is vertically aligned to top of footer.
   display-align: before
 ```
@@ -106,7 +110,7 @@ header:
   text-align: start
   font-family: Helvetica
   dominant-baseline: middle
-  # Add image to header top left. 
+  # Add 10 mm x 10 mm image to header top left. 
   background-image: dita-ot-logo.svg
   background-repeat: no-repeat
 ```
