@@ -103,6 +103,7 @@ Block keys:
 * [`topic_topic_topic`](#topic_topic_topic)
 * [`topic_topic_topic_topic`](#topic_topic_topic_topic)
 * [`cover`](#cover)
+* [`cover_title`](#cover_title)
 * [`section`](#section)
 * [`dl`](#dl)
 * [`example`](#example)
@@ -181,6 +182,19 @@ Fourth level topic titles.
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 * `title-numbering = boolean`
+
+### `cover`
+
+Cover page.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+### `cover_title`
+
+Cover page title.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
 
 ### `section`
 
