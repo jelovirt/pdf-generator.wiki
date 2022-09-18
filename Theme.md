@@ -102,6 +102,7 @@ Block keys:
 * [`topic_topic`](#topic_topic)
 * [`topic_topic_topic`](#topic_topic_topic)
 * [`topic_topic_topic_topic`](#topic_topic_topic_topic)
+* [`cover`](#cover)
 * [`section`](#section)
 * [`dl`](#dl)
 * [`example`](#example)
