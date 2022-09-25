@@ -105,6 +105,7 @@ Block keys:
 * [`cover`](#cover)
 * [`cover_title`](#cover_title)
 * [`section`](#section)
+* [`section_title`](#section_title)
 * [`dl`](#dl)
 * [`example`](#example)
 * [`example_title`](#example_title)
@@ -195,8 +196,13 @@ Cover page title.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `section`
+
+Section element.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+### `section_title`
 
 Section element title.
 
