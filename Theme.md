@@ -98,10 +98,10 @@ There is no default theme that defines base key values. Instead, a theme extends
 Block keys:
 
 * [`body`](#body)
-* [`topic`](#topic)
-* [`topic_topic`](#topic_topic)
-* [`topic_topic_topic`](#topic_topic_topic)
-* [`topic_topic_topic_topic`](#topic_topic_topic_topic)
+* [`h1`](#h1)
+* [`h2`](#h2)
+* [`h3`](#h3)
+* [`h4`](#h4)
 * [`cover`](#cover)
 * [`cover_title`](#cover_title)
 * [`section`](#section)
@@ -151,7 +151,7 @@ Default body text, for example `<p>` elements.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `topic`
+### `h1`
 
 First level topic titles.
 
@@ -159,7 +159,7 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 * `title-numbering = boolean`
 
-### `topic_topic`
+### `h2`
 
 Second level topic titles.
 
@@ -167,7 +167,7 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 * `title-numbering = boolean`
 
-### `topic_topic_topic`
+### `h3`
 
 Third level topic titles.
 
@@ -175,7 +175,7 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 * `title-numbering = boolean`
 
-### `topic_topic_topic_topic`
+### `h4`
 
 Fourth level topic titles.
 
