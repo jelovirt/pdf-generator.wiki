@@ -64,3 +64,21 @@ header:
   even:
     color: silver
 ```
+
+## Topic titles
+
+Style keys `h1`, `h2`, `h3`, and `h4` are desugared to `topic`, `topic_topic`, `topic_topic_topic`, and `topic_topic_topic_topic`, respectively.
+
+```yaml
+style:
+  h2:
+    font-weight: bold
+```
+
+desugars to
+
+```yaml
+header:
+  topic_topic:
+    font-weight: bold
+```
