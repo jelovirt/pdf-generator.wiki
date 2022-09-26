@@ -62,6 +62,9 @@ The `content` key in `header` or `footer` can be fixed text or can reference fie
 *   `chapter`: Map chapter title
 *   `folio`: current page number
 *   `folio-with-total`: current page number with total number of pages
+*   `page-number`: current page number
+*   `page-count: total number of pages
+*   `year`: current year
 
 ```yaml
 header:
