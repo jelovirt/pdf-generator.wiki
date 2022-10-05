@@ -1,8 +1,10 @@
-The theme files can contain [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) to make writing files easier. When theme files are read, they are "desugared" before passing the theme files to stylesheet generator.
+The theme files can contain [syntactic sugar](https://en.wikipedia.org/wiki/Syntactic_sugar) to make writing files easier. When theme files are read, they are "desugared" before passing the theme files to the stylesheet generator.
 
 ## Content
 
-The authoring format of `content` key is DSL that support field and variable references mixed with text.
+The authoring format of the `content` key is a [DSL](https://en.wikipedia.org/wiki/Domain-specific_language) that supports field and variable references mixed with text.
+
+You can reference DITA-OT variables by name by prefixing them with the number sign `#` and wrapping them in braces `{` `}.` For example:
 
 ```yaml
 content: "{#copyright} {year} ACME Corporation"
@@ -22,13 +24,13 @@ content:
     value: " ACME Corporation"
 ```
 
-this could result in for example
+which would result in a line like this:
 
 > © 2022 ACME Corporation
 
 ## Page dimensions
 
-When page dimensions are defined using `size` and `orientation` and keys, they are desugared to `width` and `height` keys using mapping table for known page sizes.
+When page dimensions are defined using the `size` and `orientation` keys, they are desugared to `width` and `height` keys using a mapping table for known page sizes.
 
 ```yaml
 page:
@@ -45,7 +47,7 @@ page:
 
 ## Header and footer
 
-Style keys for `header` and `footer` are collected under `odd` and `even` keys.
+Style keys for `header` and `footer` are collected under the `odd` and `even` keys.
 
 ```yaml
 header:
