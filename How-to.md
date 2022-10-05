@@ -75,11 +75,11 @@ header:
   border-bottom: solid 1pt black
   odd:
     content: "{title}"
-    # On odd/right/recto pages horizontally align content to end/right end.
+    # On odd/right/recto pages, horizontally align content to end/right side.
     text-align: end
   even:
     content: "{chapter}"
-    # On even/left/verso pages horizontally align content to start/left end.
+    # On even/left/verso pages, horizontally align content to start/left side.
     text-align: start
 footer:
   start-indent: 10mm
@@ -101,13 +101,13 @@ footer:
 ```yaml
 header:
   content: "DITA-OT"
-  # Text starts 25 mm from page left edge.
+  # Text starts 25 mm from left page edge.
   start-indent: 25mm
-  # Header start 10 mm from top page edge.
+  # Header starts 10 mm from top page edge.
   space-before: 10mm
   # Header height is 10 mm
   line-height: 10mm
-  # Image left edge is 15 mm to left from text left edge, ie. 10 mm from page left edge
+  # Image left edge is 15 mm from left text edge (10 mm from left page edge)
   padding-left: 15mm
   text-align: start
   font-family: Helvetica
