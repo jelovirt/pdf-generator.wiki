@@ -40,15 +40,15 @@ mirror_page_margins: true
 
 The `size` key supports the following values:
 
-* `A3`
-* `A4`
-* `A5`
-* `Executive`
-* `JIS B5`
-* `Tabloid`
-* `Legal`
-* `Letter`
-* `PA4`
+- `A3`
+- `A4`
+- `A5`
+- `Executive`
+- `JIS B5`
+- `Tabloid`
+- `Legal`
+- `Letter`
+- `PA4`
 
 If a required page size is not supported, `height` and `width` keys can be used to define the page size.
 
@@ -58,13 +58,13 @@ Mirror pages are set with `mirror_page_margins` key; mirror margins defaults to 
 
 The `content` key in `header` or `footer` can be fixed text or can reference fields using curly braces. Supported fields are:
 
-*   `title`: Map title
-*   `chapter`: Map chapter title
-*   `folio`: current page number
-*   `folio-with-total`: current page number with total number of pages
-*   `page-number`: current page number
-*   `page-count`: total number of pages
-*   `year`: current year
+- `title`: Map title
+- `chapter`: Map chapter title
+- `folio`: current page number
+- `folio-with-total`: current page number with total number of pages
+- `page-number`: current page number
+- `page-count`: total number of pages
+- `year`: current year
 
 ```yaml
 header:
@@ -91,8 +91,8 @@ Keys under `style` fall into block and in-line categories. Each category takes X
 
 While the style keys may look like CSS, the keys are XSL-FO properties and the underlying PDF2 plug-in does not use CSS compatibility properties.
 
-* Instead of `padding-top`, use `padding-before`.
-* Instead of `margin-left`, use `start-indent`. Note that these two keys do not have matching semantics, see [XSL 1.1][refine-margin-space-indent].
+- Instead of `padding-top`, use `padding-before`.
+- Instead of `margin-left`, use `start-indent`. Note that these two keys do not have matching semantics, see [XSL 1.1][refine-margin-space-indent].
 
 [refine-margin-space-indent]: https://www.w3.org/TR/xsl11/#refine-margin-space-indent
 
@@ -100,36 +100,36 @@ There is no default theme that defines base key values. Instead, a theme extends
 
 Block keys:
 
-* [`body`](#body)
-* [`h1`](#h1)
-* [`h2`](#h2)
-* [`h3`](#h3)
-* [`h4`](#h4)
-* [`cover`](#cover)
-* [`cover_title`](#cover_title)
-* [`section`](#section)
-* [`section_title`](#section_title)
-* [`dl`](#dl)
-* [`example`](#example)
-* [`example_title`](#example_title)
-* [`fig`](#fig)
-* [`note`](#note)
-* [`ol`](#ol)
-* [`ul`](#ul)
-* [`pre`](#pre)
-* [`codeblock`](#codeblock)
-* [`table`](#table)
-* [`toc_1`](#toc_1)
-* [`toc_2`](#toc_2)
-* [`toc_3`](#toc_3)
-* [`toc_4`](#toc_4)
+- [`body`](#body)
+- [`h1`](#h1)
+- [`h2`](#h2)
+- [`h3`](#h3)
+- [`h4`](#h4)
+- [`cover`](#cover)
+- [`cover_title`](#cover_title)
+- [`section`](#section)
+- [`section_title`](#section_title)
+- [`dl`](#dl)
+- [`example`](#example)
+- [`example_title`](#example_title)
+- [`fig`](#fig)
+- [`note`](#note)
+- [`ol`](#ol)
+- [`ul`](#ul)
+- [`pre`](#pre)
+- [`codeblock`](#codeblock)
+- [`table`](#table)
+- [`toc_1`](#toc_1)
+- [`toc_2`](#toc_2)
+- [`toc_3`](#toc_3)
+- [`toc_4`](#toc_4)
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 Inline keys:
 
-* [`link`](#link)
-* [`tm`](#tm)
+- [`link`](#link)
+- [`tm`](#tm)
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
@@ -161,7 +161,7 @@ First level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `title-numbering = boolean`
+- `title-numbering = boolean`
 
 ### `h2`
 
@@ -169,7 +169,7 @@ Second level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `title-numbering = boolean`
+- `title-numbering = boolean`
 
 ### `h3`
 
@@ -177,7 +177,7 @@ Third level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `title-numbering = boolean`
+- `title-numbering = boolean`
 
 ### `h4`
 
@@ -185,7 +185,7 @@ Fourth level topic titles.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `title-numbering = boolean`
+- `title-numbering = boolean`
 
 ### `cover`
 
@@ -199,7 +199,7 @@ Cover page title.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `content = content-template`
+- `content = content-template`
 
 ### `section`
 
@@ -219,7 +219,7 @@ Definition list element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `dl-type = 'table' | 'list' | 'html'` — style definition list as bulleted list or intended list
+- `dl-type = 'table' | 'list' | 'html'` — style definition list as bulleted list or intended list
 
 ### `example`
 
@@ -239,8 +239,8 @@ Figure element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
-* `caption-position = 'before' | 'after'` — place figure caption before or after figure.
+- `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
+- `caption-position = 'before' | 'after'` — place figure caption before or after figure.
 
 ### `note`
 
@@ -254,13 +254,11 @@ Ordered list.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `ul`
 
 Unordered list.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
 
 ### `pre`
 
@@ -268,13 +266,11 @@ Preformatted element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `codeblock`
 
 Code block element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
 
 ### `table`
 
@@ -282,9 +278,9 @@ Table element
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
-* `caption-position = 'before' | 'after'` — place figure caption before or after figure.
-* `table_continued = boolean` — output "table continued" when table breaks across pages.
+- `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
+- `caption-position = 'before' | 'after'` — place figure caption before or after figure.
+- `table_continued = boolean` — output "table continued" when table breaks across pages.
 
 ### `toc_1`
 
@@ -292,13 +288,11 @@ First level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `toc_2`
 
 Second level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
 
 ### `toc_3`
 
@@ -306,13 +300,11 @@ Third level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-
 ### `toc_4`
 
 Fourth level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
 
 ### `link`
 
@@ -320,7 +312,7 @@ Link elements.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
-* `link-url = 'true' | 'false'` — output URL for external links after explicitly defined link text.
+- `link-url = 'true' | 'false'` — output URL for external links after explicitly defined link text.
 
 ### `tm`
 
@@ -328,7 +320,7 @@ Trademark element.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
-* `symbol-scope = 'always' | 'chapter' | 'never'` — output trademark symbol always, once per chapter, or never.
+- `symbol-scope = 'always' | 'chapter' | 'never'` — output trademark symbol always, once per chapter, or never.
 
 ## Variables
 
@@ -340,9 +332,9 @@ brand:
   font:
     header: Helvetica
 style:
- topic:
-   color: $brand-primary-color
-   font-family: $brand-font-header
+  topic:
+    color: $brand-primary-color
+    font-family: $brand-font-header
 ```
 
 ## Extending themes
@@ -350,13 +342,16 @@ style:
 A theme can extend another theme using `extends` key. The value of `extends` is a URL to the theme being extended.
 
 `base.yaml`
+
 ```yaml
 brand:
   primary-color: orange
 page:
   size: A4
 ```
+
 `product/theme.yaml`
+
 ```yaml
 extends: ../base.yaml
 page:

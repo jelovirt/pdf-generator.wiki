@@ -12,14 +12,14 @@ desugars to
 
 ```yaml
 content:
-- kind: variable  
-  value: copyright
-- kind: text  
-  value: " "
-- kind: field
-  value: year
-- kind: text  
-  value: " ACME Corporation"
+  - kind: variable
+    value: copyright
+  - kind: text
+    value: " "
+  - kind: field
+    value: year
+  - kind: text
+    value: " ACME Corporation"
 ```
 
 this could result in for example
@@ -45,7 +45,7 @@ page:
 
 ## Header and footer
 
-Style keys for `header` and `footer` are collected under `odd` and `even` keys. 
+Style keys for `header` and `footer` are collected under `odd` and `even` keys.
 
 ```yaml
 header:

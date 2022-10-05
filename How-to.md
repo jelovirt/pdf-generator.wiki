@@ -11,7 +11,6 @@ page:
   outside: 20mm
   bottom: 20mm
   inside: 20mm
-
 ```
 
 ## Simple header and footer
@@ -38,10 +37,10 @@ footer:
 ```yaml
 page:
   size: A4
-  # The body content starts 30 mm from top of page edge. 
+  # The body content starts 30 mm from top of page edge.
   top: 30mm
   outside: 20mm
-  # The body content ends 30 mm from bottom of page edge. 
+  # The body content ends 30 mm from bottom of page edge.
   bottom: 30mm
   inside: 20mm
 header:
@@ -119,4 +118,3 @@ header:
 ```
 
 ![](header-image.svg)
-
