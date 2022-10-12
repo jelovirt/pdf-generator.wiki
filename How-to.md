@@ -67,7 +67,7 @@ If `extent` is not set, the value defaults to page `top` for header and page `bo
 
 ```yaml
 # Generate duplex header and footer
-mirror_page_margins: true
+mirror-page-margins: true
 header:
   start-indent: 10mm
   end-indent: 10mm
