@@ -69,7 +69,7 @@ header:
 
 ## Topic titles
 
-Style keys `h1`, `h2`, `h3`, and `h4` are desugared to `topic`, `topic_topic`, `topic_topic_topic`, and `topic_topic_topic_topic`, respectively.
+Style keys `h1`, `h2`, `h3`, and `h4` are desugared to `topic`, `topic-topic`, `topic-topic-topic`, and `topic-topic-topic-topic`, respectively.
 
 ```yaml
 style:
@@ -81,6 +81,6 @@ desugars to
 
 ```yaml
 header:
-  topic_topic:
+  topic-topic:
     font-weight: bold
 ```
