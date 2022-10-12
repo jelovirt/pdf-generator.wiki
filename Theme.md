@@ -35,7 +35,7 @@ page:
   outside: 20mm
   bottom: 20mm
   inside: 30mm
-mirror_page_margins: true
+mirror-page-margins: true
 ```
 
 The `size` key supports the following values:
@@ -52,7 +52,7 @@ The `size` key supports the following values:
 
 If a required page size is not supported, `height` and `width` keys can be used to define the page size.
 
-Mirror pages are set with `mirror_page_margins` key; mirror margins defaults to `false`.
+Mirror pages are set with `mirror-page-margins` key; mirror margins defaults to `false`.
 
 ## Header and footer
 
@@ -111,7 +111,7 @@ Block keys:
 - [`section_title`](#section_title)
 - [`dl`](#dl)
 - [`example`](#example)
-- [`example_title`](#example_title)
+- [`example-title`](#example_title)
 - [`fig`](#fig)
 - [`note`](#note)
 - [`ol`](#ol)
@@ -119,10 +119,10 @@ Block keys:
 - [`pre`](#pre)
 - [`codeblock`](#codeblock)
 - [`table`](#table)
-- [`toc_1`](#toc_1)
-- [`toc_2`](#toc_2)
-- [`toc_3`](#toc_3)
-- [`toc_4`](#toc_4)
+- [`toc-1`](#toc_1)
+- [`toc-2`](#toc_2)
+- [`toc-3`](#toc_3)
+- [`toc-4`](#toc_4)
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
@@ -207,7 +207,7 @@ Section element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `section_title`
+### `section-title`
 
 Section element title.
 
@@ -227,7 +227,7 @@ Example element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `example_title`
+### `example-title`
 
 Example element title.
 
@@ -280,27 +280,27 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 - `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
 - `caption-position = 'before' | 'after'` — place figure caption before or after figure.
-- `table_continued = boolean` — output "table continued" when table breaks across pages.
+- `table-continued = boolean` — output "table continued" when table breaks across pages.
 
-### `toc_1`
+### `toc-1`
 
 First level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `toc_2`
+### `toc-2`
 
 Second level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `toc_3`
+### `toc-3`
 
 Third level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `toc_4`
+### `toc-4`
 
 Fourth level TOC entry.
 
