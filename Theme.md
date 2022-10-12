@@ -108,7 +108,7 @@ Block keys:
 - [`cover`](#cover)
 - [`cover_title`](#cover_title)
 - [`section`](#section)
-- [`section_title`](#section_title)
+- [`section-title`](#section_title)
 - [`dl`](#dl)
 - [`example`](#example)
 - [`example-title`](#example_title)
