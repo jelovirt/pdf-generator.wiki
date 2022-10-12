@@ -113,12 +113,14 @@ Block keys:
 - [`example`](#example)
 - [`example-title`](#example_title)
 - [`fig`](#fig)
+- [`fig-caption`](#fig_caption)
 - [`note`](#note)
 - [`ol`](#ol)
 - [`ul`](#ul)
 - [`pre`](#pre)
 - [`codeblock`](#codeblock)
 - [`table`](#table)
+- [`table-caption`](#table_caption)
 - [`toc-1`](#toc_1)
 - [`toc-2`](#toc_2)
 - [`toc-3`](#toc_3)
@@ -242,6 +244,12 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 - `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
 - `caption-position = 'before' | 'after'` — place figure caption before or after figure.
 
+### `fig-caption`
+
+Figure caption.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
 ### `note`
 
 Note element.
@@ -274,13 +282,19 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 ### `table`
 
-Table element
+Table element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 - `caption-number = 'chapter' | 'document'` — number figures with chapter prefix or use whole document numbering.
 - `caption-position = 'before' | 'after'` — place figure caption before or after figure.
 - `table-continued = boolean` — output "table continued" when table breaks across pages.
+
+### `table-caption`
+
+Table caption.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 ### `toc-1`
 
