@@ -106,21 +106,21 @@ Block keys:
 - [`h3`](#h3)
 - [`h4`](#h4)
 - [`cover`](#cover)
-- [`cover_title`](#cover_title)
+- [`cover-title`](#cover-title)
 - [`section`](#section)
-- [`section-title`](#section_title)
+- [`section-title`](#section-title)
 - [`dl`](#dl)
 - [`example`](#example)
-- [`example-title`](#example_title)
+- [`example-title`](#example-title)
 - [`fig`](#fig)
-- [`fig-caption`](#fig_caption)
+- [`fig-caption`](#fig-caption)
 - [`note`](#note)
 - [`ol`](#ol)
 - [`ul`](#ul)
 - [`pre`](#pre)
 - [`codeblock`](#codeblock)
 - [`table`](#table)
-- [`table-caption`](#table_caption)
+- [`table-caption`](#table-caption)
 - [`toc-1`](#toc_1)
 - [`toc-2`](#toc_2)
 - [`toc-3`](#toc_3)
@@ -195,7 +195,7 @@ Cover page.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `cover_title`
+### `cover-title`
 
 Cover page title.
 
