@@ -115,19 +115,9 @@ Block keys:
 - [`fig`](#fig)
 - [`fig-caption`](#fig-caption)
 - [`note`](#note)
-- [`note-tip`](#note-tip)
-- [`note-fastpath`](#note-fastpath)
-- [`note-restriction`](#note-restriction)
-- [`note-important`](#note-important)
-- [`note-remember`](#note-remember)
-- [`note-attention`](#note-attention)
-- [`note-caution`](#note-caution)
-- [`note-notice`](#note-notice)
-- [`note-danger`](#note-danger)
-- [`note-warning`](#note-warning)
-- [`note-trouble`](#note-trouble)
-- [`note-other`](#note-other)
-
+- [`note-label`](#note-label)
+- [`note-<type>`](#note-type)
+- [`note-<type>-label`](#note-type-label)
 - [`ol`](#ol)
 - [`ul`](#ul)
 - [`pre`](#pre)
@@ -269,83 +259,41 @@ Note element with `@type` `note` or without `@type`.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `note-tip`
+### `note-label`
 
-Note element with `@type` `tip`.
+Label for note elements.
 
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
-### `note-fastpath`
+- `content` — content template.
 
-Note element with `@type` `fastpath`.
+### `note-<type>`
 
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+Note element with `@type`. Type values are:
 
-### `note-restriction`
-
-Note element with `@type` `restriction`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-important`
-
-Note element with `@type` `important`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-remember`
-
-Note element with `@type` `remember`.
+* `note`
+* `tip`
+* `fastpath`
+* `restriction`
+* `important`
+* `remember`
+* `attention`
+* `caution`
+* `notice`
+* `danger`
+* `warning`
+* `trouble`
+* `other`
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-### `note-attention`
+### `note-<type>-label`
 
-Note element with `@type` `attention`.
+Label for note elements with `@type`.
 
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
-### `note-caution`
-
-Note element with `@type` `caution`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-notice`
-
-Note element with `@type` `notice`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-danger`
-
-Note element with `@type` `danger`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-warning`
-
-Note element with `@type` `warning`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-trouble`
-
-Note element with `@type` `trouble`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note-other`
-
-Note element with `@type` `other`.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-### `note`
-
-Note element.
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+- `content` — content template.
 
 ### `ol`
 
