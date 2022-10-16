@@ -253,6 +253,10 @@ Figure caption.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
+- `content`: Contents of table caption. Supported fields are:
+    - `number`: caption number
+    - `title`: caption contents
+
 ### `note`
 
 Note element with `@type` `note` or without `@type`.
@@ -334,6 +338,10 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 Table caption.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+- `content`: Contents of table caption. Supported fields are:
+    - `number`: caption number
+    - `title`: caption contents
 
 ### `toc-1`
 
