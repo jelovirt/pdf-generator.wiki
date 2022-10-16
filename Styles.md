@@ -216,6 +216,12 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
     - `number`: caption number
     - `title`: caption contents
 
+### `table-header`
+
+Table header row
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
 ### `toc-1`
 
 First level TOC entry.
