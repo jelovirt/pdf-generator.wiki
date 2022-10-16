@@ -8,7 +8,7 @@ page:
   outside: 20mm
   bottom: 20mm
   inside: 30mm
-mirror-page-margins: true
+  mirror-margins: true
 ```
 
 The `size` key supports the following values:
@@ -25,4 +25,4 @@ The `size` key supports the following values:
 
 If a required page size is not supported, `height` and `width` keys can be used to define the page size.
 
-Mirror pages are set with `mirror-page-margins` key; mirror margins defaults to `false`.
+Mirror pages are set with `mirror-margins` key; mirror margins defaults to `false`.
