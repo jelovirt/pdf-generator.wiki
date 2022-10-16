@@ -9,46 +9,6 @@ While the style keys may look like CSS, the keys are XSL-FO properties and the u
 
 There is no default theme that defines base key values. Instead, a theme extends the PDF2 default styling. If you want to set sane defaults, use [`extends` key](#extending-themes) to set defaults.
 
-Block keys:
-
-- [`body`](#body)
-- [`h1`](#h1)
-- [`h2`](#h2)
-- [`h3`](#h3)
-- [`h4`](#h4)
-- [`cover`](#cover)
-- [`cover-title`](#cover-title)
-- [`section`](#section)
-- [`section-title`](#section-title)
-- [`dl`](#dl)
-- [`example`](#example)
-- [`example-title`](#example-title)
-- [`fig`](#fig)
-- [`fig-caption`](#fig-caption)
-- [`note`](#note)
-- [`note-label`](#note-label)
-- [`note-<type>`](#note-type)
-- [`note-<type>-label`](#note-type-label)
-- [`ol`](#ol)
-- [`ul`](#ul)
-- [`pre`](#pre)
-- [`codeblock`](#codeblock)
-- [`table`](#table)
-- [`table-caption`](#table-caption)
-- [`toc-1`](#toc_1)
-- [`toc-2`](#toc_2)
-- [`toc-3`](#toc_3)
-- [`toc-4`](#toc_4)
-
-The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
-
-Inline keys:
-
-- [`link`](#link)
-- [`tm`](#tm)
-
-The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
-
 ```yaml
 style:
   body:
@@ -64,6 +24,8 @@ style:
     color: blue
     text-decoration: underline
 ```
+
+## Block keys
 
 ### `body`
 
@@ -277,6 +239,8 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 Fourth level TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
+## Inline keys
 
 ### `link`
 
