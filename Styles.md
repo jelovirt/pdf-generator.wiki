@@ -197,6 +197,7 @@ Code block element.
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 * `line-numbering = boolean` – line numbering.
+* `show-whitespace = boolean` – show whitespace characters.
 
 ### `table`
 
@@ -265,3 +266,21 @@ Trademark element.
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
 - `symbol-scope = 'always' | 'chapter' | 'never'` — output trademark symbol always, once per chapter, or never.
+
+### `keyword`
+
+Keyword element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `term`
+
+Term element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `codeph`
+
+Code phrase element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
