@@ -33,6 +33,12 @@ Default body text, for example `<p>` elements.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
+### `shortdesc`
+
+Shortdesc and abstract styles.
+
+The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
+
 ### `h1`
 
 First level topic titles.
