@@ -290,3 +290,33 @@ The styling properties that can be used are listed in [XSL fo:inline](https://ww
 Code phrase element.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `filepath`
+
+File path element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `cmdname`
+
+Comment name element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `varname`
+
+Variable name element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `userinput`
+
+User input element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
+
+### `systemoutput`
+
+System output element.
+
+The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
