@@ -17,13 +17,13 @@ page:
 
 ```yaml
 header:
-  content: "{title}"
+  content: '{title}'
   start-indent: 10mm
   end-indent: 10mm
   border-bottom: solid 1pt black
   text-align: center
 footer:
-  content: "{folio-with-total}"
+  content: '{folio-with-total}'
   start-indent: 10mm
   end-indent: 10mm
   border-top: solid 1pt black
@@ -44,7 +44,7 @@ page:
   bottom: 30mm
   inside: 20mm
 header:
-  content: "{title}"
+  content: '{title}'
   # The header starts directly from top of page edge and is 20 mm high.
   extent: 20mm
   # The header starts 20 mm from start/left of page edge
@@ -52,7 +52,7 @@ header:
   # The header content is vertically aligned to bottom of header.
   display-align: after
 footer:
-  content: "{folio-with-total}"
+  content: '{folio-with-total}'
   # The footer starts directly from bottom of page edge and is 20 mm high.
   extent: 20mm
   # The footer starts 20 mm from start/left of page edge
@@ -74,11 +74,11 @@ header:
   padding-after: 6pt
   border-bottom: solid 1pt black
   odd:
-    content: "{title}"
+    content: '{title}'
     # On odd/right/recto pages, horizontally align content to end/right side.
     text-align: end
   even:
-    content: "{chapter}"
+    content: '{chapter}'
     # On even/left/verso pages, horizontally align content to start/left side.
     text-align: start
 footer:
@@ -87,10 +87,10 @@ footer:
   padding-after: 6pt
   border-bottom: solid 1pt black
   odd:
-    content: "{folio-with-total}"
+    content: '{folio-with-total}'
     text-align: end
   even:
-    content: "{folio-with-total}"
+    content: '{folio-with-total}'
     text-align: start
 ```
 
@@ -100,7 +100,7 @@ footer:
 
 ```yaml
 header:
-  content: "DITA-OT"
+  content: 'DITA-OT'
   # Text starts 25 mm from left page edge.
   start-indent: 25mm
   # Header starts 10 mm from top page edge.

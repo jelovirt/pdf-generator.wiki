@@ -7,7 +7,7 @@ The authoring format of the `content` key is a [DSL](https://en.wikipedia.org/wi
 You can reference DITA-OT variables by name by prefixing them with the number sign `#` and wrapping them in braces `{` `}.` For example:
 
 ```yaml
-content: "{#copyright} {year} ACME Corporation"
+content: '{#copyright} {year} ACME Corporation'
 ```
 
 desugars to
@@ -17,11 +17,11 @@ content:
   - kind: variable
     value: copyright
   - kind: text
-    value: " "
+    value: ' '
   - kind: field
     value: year
   - kind: text
-    value: " ACME Corporation"
+    value: ' ACME Corporation'
 ```
 
 which would result in a line like this:

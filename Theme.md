@@ -8,10 +8,10 @@ A theme is either JSON or YAML file.
 page:
   size: A4
 header:
-  content: "{title}"
+  content: '{title}'
   border-after: solid 1pt black
 footer:
-  content: "{folio}"
+  content: '{folio}'
   text-align: center
 style:
   body:
@@ -22,4 +22,3 @@ style:
     font-weight: bold
     color: gray
 ```
-

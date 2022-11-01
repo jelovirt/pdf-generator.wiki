@@ -133,8 +133,8 @@ Figure caption.
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 - `content`: Contents of figure caption. Supported fields are:
-    - `number`: caption number
-    - `title`: caption contents
+  - `number`: caption number
+  - `title`: caption contents
 
 ### `note`
 
@@ -154,19 +154,19 @@ The styling properties that can be used are listed in [XSL fo:inline](https://ww
 
 Note element with `@type`. Type values are:
 
-* `note`
-* `tip`
-* `fastpath`
-* `restriction`
-* `important`
-* `remember`
-* `attention`
-* `caution`
-* `notice`
-* `danger`
-* `warning`
-* `trouble`
-* `other`
+- `note`
+- `tip`
+- `fastpath`
+- `restriction`
+- `important`
+- `remember`
+- `attention`
+- `caution`
+- `notice`
+- `danger`
+- `warning`
+- `trouble`
+- `other`
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
@@ -202,8 +202,8 @@ Code block element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
-* `line-numbering = boolean` – line numbering.
-* `show-whitespace = boolean` – show whitespace characters.
+- `line-numbering = boolean` – line numbering.
+- `show-whitespace = boolean` – show whitespace characters.
 
 ### `table`
 
@@ -222,8 +222,8 @@ Table caption.
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 - `content`: Contents of table caption. Supported fields are:
-    - `number`: caption number
-    - `title`: caption contents
+  - `number`: caption number
+  - `title`: caption contents
 
 ### `table-header`
 

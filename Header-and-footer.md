@@ -10,7 +10,7 @@ The `content` key in `header` or `footer` can be fixed text or can reference fie
 
 ```yaml
 header:
-  content: "{title} — {chapter}"
+  content: '{title} — {chapter}'
   border-after: solid 1pt black
 ```
 
@@ -20,9 +20,9 @@ For separate header or footer definition for recto and verso pages, use `odd` an
 header:
   border-after: solid 1pt black
   odd:
-    content: "{title}"
+    content: '{title}'
     text-align: end
   even:
-    content: "{chapter}"
+    content: '{chapter}'
     text-align: start
 ```
