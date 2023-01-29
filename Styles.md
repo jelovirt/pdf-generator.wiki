@@ -281,19 +281,19 @@ The styling properties that can be used are listed in [XSL fo:block](https://www
 
 ### `hazardstatement`
 
-Hazardstatement element.
+Hazard statement element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 ### `hazardstatement-label`
 
-Hazardstatement-label element.
+Hazard statement label element.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
 ### `hazardstatement-<type>-label`
 
-Hazardstatement-<type>-label element.
+Label for hazard statement elements with `@type`.
 
 The styling properties that can be used are listed in [XSL fo:block](https://www.w3.org/TR/xsl11/#fo_block).
 
