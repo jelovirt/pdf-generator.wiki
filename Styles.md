@@ -375,7 +375,6 @@ System output element.
 
 The styling properties that can be used are listed in [XSL fo:inline](https://www.w3.org/TR/xsl11/#fo_inline).
 
-
 ### `apiname`
 
 Apiname element.
