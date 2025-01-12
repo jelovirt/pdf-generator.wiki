@@ -77,6 +77,22 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 
 - `title-numbering = boolean`
 
+### `h5`
+
+Fifth-level topic titles.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+- `title-numbering = boolean`
+
+### `h6`
+
+Sixth-level topic titles.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+- `title-numbering = boolean`
+
 ### `cover`
 
 Cover page.
