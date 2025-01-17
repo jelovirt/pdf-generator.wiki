@@ -45,49 +45,9 @@ Shortdesc and abstract styles.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
-### `h1`
+### `h<n>`
 
-First-level topic titles.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `title-numbering = boolean`
-
-### `h2`
-
-Second-level topic titles.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `title-numbering = boolean`
-
-### `h3`
-
-Third-level topic titles.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `title-numbering = boolean`
-
-### `h4`
-
-Fourth-level topic titles.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `title-numbering = boolean`
-
-### `h5`
-
-Fifth-level topic titles.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `title-numbering = boolean`
-
-### `h6`
-
-Sixth-level topic titles.
+Topic titles. `<n>` is a number ranging from 1 to 6, representing each of the six heading levels.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
