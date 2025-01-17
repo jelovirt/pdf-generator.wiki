@@ -119,14 +119,6 @@ Section element title.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
-### `dl`
-
-Definition list element.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-- `dl-type = 'table' | 'list' | 'html'` — Style definition list as bulleted list or indented list.
-
 ### `example`
 
 Example element.
@@ -213,6 +205,14 @@ The styling properties that can be used are listed in [XSL fo:inline] and [XSL e
 
 - `content` — Content template.
 
+### `dl`
+
+Definition list element.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+- `dl-type = 'table' | 'list' | 'html'` — Style definition list as bulleted list or indented list.
+
 ### `ol`
 
 Ordered list.
@@ -222,6 +222,30 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 ### `ul`
 
 Unordered list.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `parml`
+
+Parameter list element.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `plentry`
+
+Parameter list entry element.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `pt`
+
+Parameter term element within a parameter list entry.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `pd`
+
+Parameter definition element within a parameter list entry.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
@@ -287,30 +311,6 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 ### `toc-<n>`
 
 TOC entry in main TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-### `parml`
-
-Parameter list element.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-### `plentry`
-
-Parameter list entry element.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-### `pt`
-
-Parameter term element within a parameter list entry.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-### `pd`
-
-Parameter definition element within a parameter list entry.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
