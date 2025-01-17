@@ -596,7 +596,7 @@ Menu cascade element used to document a series of menu choices.
 
 The styling properties that can be used are listed in [XSL fo:inline] and [XSL extensions].
 
-### `shortcut`
+- `separator-content = content-template` — Separator between uicontrol elements, defaults to `" > "`.
 
 Keyboard shortcut element.
 
