@@ -101,6 +101,12 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 
 - `title-numbering = boolean`
 
+### `chapter-toc-<n>`
+
+TOC entry in chapter TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
 ### `part`
 
 Part title.
@@ -108,6 +114,18 @@ Part title.
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
 - `title-numbering = boolean`
+
+### `part-toc-chapter`
+
+Bookmap chapter TOC entry in part TOC.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `part-toc-<n>`
+
+TOC entry in part TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
 ### `cover`
 
@@ -288,27 +306,27 @@ Table header row
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
-### `toc-1`
+### `toc-appendix`
 
-First-level TOC entry.
-
-The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
-
-### `toc-2`
-
-Second-level TOC entry.
+Bookmap appendix TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
-### `toc-3`
+### `toc-chapter`
 
-Third-level TOC entry.
+Bookmap chapter TOC entry.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
-### `toc-4`
+### `toc-part`
 
-Fourth-level TOC entry.
+Bookmap part TOC entry.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `toc-<n>`
+
+TOC entry in main TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
