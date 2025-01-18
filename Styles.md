@@ -61,6 +61,12 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 
 - `title-numbering = boolean`
 
+### `chapter-toc`
+
+Chapter table of contents.
+
+- `maximum-level = number` — number of TOC levels to show
+
 ### `chapter-toc-<n>`
 
 TOC entry in chapter TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
@@ -75,6 +81,12 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 
 - `title-numbering = boolean`
 
+### `part-toc`
+
+Part table of contents.
+
+- `maximum-level = number` — number of TOC levels to show
+
 ### `part-toc-chapter`
 
 Bookmap chapter TOC entry in part TOC.
@@ -84,6 +96,18 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 ### `part-toc-<n>`
 
 TOC entry in part TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `appendix-toc`
+
+Appendix table of contents.
+
+- `maximum-level = number` — number of TOC levels to show
+
+### `appendix-toc-<n>`
+
+TOC entry in appendix TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
@@ -289,6 +313,12 @@ The styling properties that can be used are listed in [XSL fo:block] and [XSL ex
 Table header row
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+### `toc`
+
+Table of contents.
+
+- `maximum-level = number` — number of TOC levels to show
 
 ### `toc-appendix`
 
