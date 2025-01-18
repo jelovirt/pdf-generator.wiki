@@ -99,6 +99,16 @@ TOC entry in part TOC. `<n>` is a number ranging from 1 to 6, representing each 
 
 The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
 
+### `appendix`
+
+Appendix title.
+
+The styling properties that can be used are listed in [XSL fo:block] and [XSL extensions].
+
+<!--
+- `title-numbering = boolean`
+-->
+
 ### `appendix-toc`
 
 Appendix table of contents.
