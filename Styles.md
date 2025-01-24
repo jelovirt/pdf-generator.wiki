@@ -638,6 +638,8 @@ The styling properties that can be used are listed in [XSL fo:inline] and [XSL e
 
 - `separator-content = content-template` — Separator between uicontrol elements, defaults to `" > "`.
 
+### `shortcut`
+
 Keyboard shortcut element.
 
 The styling properties that can be used are listed in [XSL fo:inline] and [XSL extensions].
