@@ -52,6 +52,14 @@ Bookmap chapter TOC entry in part TOC.
 
 TOC entry in part TOC. `<n>` is a number ranging from 1 to 6, representing each of the six TOC entry levels.
 
+### `glossary`
+
+Glossary title.
+
+### `index`
+
+Index title.
+
 ### `appendix`
 
 Appendix title.
