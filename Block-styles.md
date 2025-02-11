@@ -108,6 +108,10 @@ Example element.
 
 Example element title.
 
+### `task-labels`
+
+Boolean key to generate default section labels for tasks.
+
 ### `fig`
 
 Figure element.
